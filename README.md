@@ -4,7 +4,7 @@ An API that handles Books, Addresses and Users
 
 Last updated:
 
-- 18-11-2026
+- 02-12-2026
 
 Python Version local:
 
